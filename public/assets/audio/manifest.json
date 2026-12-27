@@ -1,0 +1,41 @@
+[
+  {
+    "name": "rain",
+    "file": "rain.mp3",
+    "title": "Nature Sounds - Rain Sounds",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://archive.org/details/relaxingrainsounds"
+  },
+  {
+    "name": "city",
+    "file": "city.mp3",
+    "title": "Dame Street, Dublin, Co. Dublin, Ireland - The Sunken Hum Broadcast 112 - Church Bells and City Traffic - 22 April 2013",
+    "creator": "Natalia Beylis",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/aporee_17565_20443"
+  },
+  {
+    "name": "ocean",
+    "file": "ocean.mp3",
+    "title": "Brighton Beach, East Sussex, UK - Strong sea waves",
+    "creator": "RorySmith",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/aporee_27515_31722"
+  },
+  {
+    "name": "birds",
+    "file": "birds.mp3",
+    "title": "Georgenallee 28, 06846 Dessau-Roßlau, Germany - Birds chirping",
+    "creator": "liorpinsky",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/aporee_44291_50369"
+  },
+  {
+    "name": "crickets",
+    "file": "crickets.mp3",
+    "title": "Crickets At Night D.D.Teoli Jr.",
+    "creator": "D.D.Teoli Jr.",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://archive.org/details/crickets-at-night-d.-d.-teoli-jr.-1"
+  }
+]
